@@ -9,6 +9,10 @@ terraform {
       source  = "registry.terraform.io/GlueOps/autoglue"
       version = "0.10.12"
     }
+    aws = {
+      source  = "hashicorp/aws"
+      version = "6.75.0"
+    }
   }
 }
 
