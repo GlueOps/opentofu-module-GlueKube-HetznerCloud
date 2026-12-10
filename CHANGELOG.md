@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/compare/v1.8.0...v1.8.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* remove unused providers ([#77](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/issues/77)) ([4b50856](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/commit/4b50856478c00d628c5e94aaf6465f9b2166be4b))
+
 ## [1.8.0](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/compare/v1.7.0...v1.8.0) (2026-11-23)
 
 
