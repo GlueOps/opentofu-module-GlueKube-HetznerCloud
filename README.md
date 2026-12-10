@@ -156,7 +156,6 @@ module "captain" {
 | Name | Version |
 |------|---------|
 | <a name="requirement_autoglue"></a> [autoglue](#requirement\_autoglue) | 0.10.12 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | 6.75.0 |
 | <a name="requirement_hcloud"></a> [hcloud](#requirement\_hcloud) | 1.66.0 |
 
 ## Providers
