@@ -17,7 +17,7 @@ module "captain" {
   region         = var.provider_credentials.region
 
   cluster_metadata = {
-    calico_network_calico_cidr = "172.16.0.0/16"
+    calico_network_calico_cidr = var.calico_config.calico_network_calico_cidr # from terraform/gluekube/.tfvars
     network_service_cidr       = "192.168.0.0/16"
     cloud                      = "hetzner"
   }
