@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.2](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/compare/v1.8.1...v1.8.2) (2026-12-16)
+
+
+### Documentation
+
+* reference calico_config from the captain tfvars in the example ([#79](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/issues/79)) ([6fe48c7](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/commit/6fe48c73984be9c5ce26a7ee90e9f76751947154))
+
 ## [1.8.1](https://github.com/GlueOps/opentofu-module-GlueKube-HetznerCloud/compare/v1.8.0...v1.8.1) (2026-12-10)
 
 
